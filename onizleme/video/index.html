@@ -1,24 +1,60 @@
-<title>Usta Hikaye 01</title>
+<title>Usta Hikayeleri</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
-  /* Tek görünüm: koyu sahne, ortada 9:16 hikaye, altında sesli metin */
+  /* Tek görünüm: koyu sahne, telefon ekranı genişliğinde dikey hikayeler alt alta */
   :root { --bg:#0D0D0F; --fg:#F2F2F2; --muted:#9A9AA0; --accent:#B3001B; --line:#26262B; color-scheme: dark; }
   body { background:var(--bg); color:var(--fg); font-family:"Archivo", system-ui, -apple-system, sans-serif;
          padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px));
-         padding-block:20px 40px; }
-  .wrap { max-width:420px; margin:0 auto; display:flex; flex-direction:column; gap:16px; }
+         padding-block:20px 48px; }
+  .wrap { max-width:420px; margin:0 auto; display:flex; flex-direction:column; gap:40px; }
+  .hikaye { display:flex; flex-direction:column; gap:12px; }
   .etiket { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
-  h1 { font-size:22px; margin:0; text-wrap:balance; }
+  .etiket b { color:var(--accent); font-weight:600; }
+  h2 { font-size:22px; margin:0; text-wrap:balance; }
   video { width:100%; max-width:100%; aspect-ratio:9/16; background:#000; border-radius:10px; display:block; }
-  .not { font-size:14px; line-height:1.55; color:var(--muted); border-top:1px solid var(--line); padding-top:14px; }
-  .metin { font-size:16px; line-height:1.6; }
-  .metin b { background:var(--accent); color:#fff; padding:0 4px; font-weight:600; }
+  .metin { font-size:15px; line-height:1.6; margin:0; }
+  .not { font-size:13px; line-height:1.55; color:var(--muted); margin:0; }
+  .bekliyor { aspect-ratio:9/16; max-width:100%; border:1px dashed var(--line); border-radius:10px; display:grid; place-items:center; color:var(--muted); font-size:14px; }
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap">
 <div class="wrap">
-  <div class="etiket">Hikaye 01 · 15 sn · sesli</div>
-  <h1>Aklım yeni işlerde</h1>
-  <video src="01_aklim_yeni_islerde_v2.mp4" controls playsinline preload="metadata"></video>
-  <p class="metin">Daha yapacak <b>çok işim var.</b> Bana ne başardığımı soruyorlar. Anlatıyorum. Nereden başladığımı soruyorlar. Onu da anlatıyorum. Ama bir şey daha sorun bana: <b>Şimdi ne yapacaksın usta?</b> İşte o zaman <b>gözüm parlar.</b> Çünkü benim aklım <b>yeni işlerde.</b></p>
-  <p class="not">Ses: Usta'nın ElevenLabs klonu (klon 51). Görüntü: Gemini videosu (sokakta yürüyüş, ileri bakış, masada plan), ağır çekim, 1080x1920. Sesi açmak için videoya dokun.</p>
+
+  <section class="hikaye">
+    <div class="etiket"><b>01</b> · Yazılı · klon ses · 15 sn</div>
+    <h2>Aklım yeni işlerde</h2>
+    <video src="01_aklim_yeni_islerde_v2.mp4" controls playsinline preload="metadata"></video>
+    <p class="metin">"Daha yapacak çok işim var… Şimdi ne yapacaksın usta? İşte o zaman gözüm parlar. Çünkü benim aklım yeni işlerde."</p>
+    <p class="not">Sokakta yürüyüş, ileri bakış, masada plan. Altyazı sesle kelime kelime.</p>
+  </section>
+
+  <section class="hikaye">
+    <div class="etiket"><b>02</b> · Yazısız · konuşmasız · 12 sn</div>
+    <h2>Sessiz sabah</h2>
+    <video src="02_sessiz_sabah.mp4" controls playsinline preload="metadata"></video>
+    <p class="not">Kepenk açılıyor, şapka düzeltiliyor, tezgaha geçiliyor. Siyah-beyazdan renge. Yalnızca ortam sesi; Instagram'da müzik eklenebilir.</p>
+  </section>
+
+  <section class="hikaye">
+    <div class="etiket"><b>03</b> · Tek kelime · klon ses · 8 sn</div>
+    <h2>Sandalyeni kendin çek</h2>
+    <video src="03_tek_kelime.mp4" controls playsinline preload="metadata"></video>
+    <p class="metin">"Kimse sana sandalyeni getirmez. Masaya oturacaksan sandalyeni kendin çekeceksin. İstemeyi bilmeyen hakkını da bilmez."</p>
+    <p class="not">Her vuruşta ekranı kaplayan tek kelime, sert siyah-beyaz kurgu, sonda renk.</p>
+  </section>
+
+  <section class="hikaye">
+    <div class="etiket"><b>04</b> · Yazısız · klon ses</div>
+    <h2>Çelik</h2>
+    <div class="bekliyor">Hazırlanıyor</div>
+    <p class="metin">"Çelik yalan söylemez. Acele edeni de üşengeci de sesinden tanır."</p>
+  </section>
+
+  <section class="hikaye">
+    <div class="etiket"><b>05</b> · Yazılı · etkileşimli · 13 sn</div>
+    <h2>Kaybetmekten mi korkuyorsun?</h2>
+    <video src="05_meydan.mp4" controls playsinline preload="metadata"></video>
+    <p class="metin">"Kaybetmekten mi korkuyorsun? Cesaret yanlış yapmayacağına inanmak değildir. Yanlıştan sonra da karar verebilmektir."</p>
+    <p class="not">Sondaki boş çerçeve Instagram anketi için. Öneri: "Bugün bir karar vereceğim" / "Biraz daha düşüneceğim".</p>
+  </section>
+
 </div>
