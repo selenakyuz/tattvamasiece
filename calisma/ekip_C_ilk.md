@@ -1,135 +1,134 @@
-# EKIP C — SIIR VE SES — Onay turu
+# EKİP C — ŞİİR VE SES — Onay turu
 
-Kaynak: `materyal/metin/siir_kitabi.txt`. Satir numaralari dosyanin fiziksel satiridir (dosya bos bir satirla basliyor; `sed -n 'Np'` ile birebir kontrol edildi). Secilen dizelerin hicbirinde sapkali harf yok. Dizeler imzasiz; altlarina yalnizca siir adi yazilir.
+Kaynak: `materyal/metin/siir_kitabi.txt`. Satır numaraları dosyanın fiziksel satırıdır (dosya boş bir satırla başlıyor; her satır `sed -n 'Np'` ile birebir kontrol edildi). Seçilen dizelerin hiçbirinde şapkalı harf yok. Dizeler imzasız; altlarına yalnızca şiir adı yazılır.
 
-Bilerek elenenler: Bes Tas, Agliyarak, Sifir Onluk, Ustama Cay (yas/olum/aglama); Delilik, Ilkler, Tuz Dolabi, Kaldirimdaki Cocuga 1316 (dunyada ilk / rekor); Kar 312-313, Moskova, Dunya Haritasi (Moskova, dogrulanmamis Tokyo, "Yetmis yas" ile yas vurgusu); Heykel 1143, Son Soz Benim 1297, Iki Bin (sube, calisan sayisi); Cizirti 738 ("en buyuk zincir" iddiasi).
+Bilerek elenenler: Beş Taş, Ağlayarak, Sıfır Önlük, Ustama Çay (yas/ölüm/ağlama); Delilik, İlkler, Tuz Dolabı, Kaldırımdaki Çocuğa 1316 (dünyada ilk / rekor); Kar 312-313, Moskova, Dünya Haritası (Moskova, doğrulanmamış Tokyo, "Yetmiş yaş" ile yaş vurgusu); Heykel 1143, Son Söz Benim 1297, İki Bin (şube ve çalışan sayısı); Cızırtı 738 ("en büyük zincir" iddiası).
 
 ---
 
-## 1. Kullanilan mercekler (8 adet)
+## 1. Kullanılan mercekler (8 adet)
 
-- **Mercek 1, Instagram hikaye mekanikleri:** Dizenin kendi fiili cikartmaya donusuyor. "Getirin o kelimeyi buraya" soru kutusu oluyor, Kaide'deki "Sira sende" Instagram'in "Sira Sende" cikartmasiyla bulusuyor, emoji kaydirici bir terazi ibresi gibi calisiyor.
-- **Mercek 2, esnaf/kasap dili:** Onluk, bileme celigi, terazi kefesi ve cekic, dizenin icindeki gercek alet olarak sahneye konuyor. Her biri metafor olmadan once nesne olarak gorunuyor.
-- **Mercek 3, Ahilik ve esnaf ahlaki:** Onlugun kirasi ile Ahi geleneginde ustaliga gecisteki kusak/pestamal kusanma gelenegi arasinda kopru kuruluyor; olcude ve tartida dogruluk Terazi dizesiyle eslesiyor (yayindan once birincil kaynakla dogrulanacak).
-- **Mercek 4, Aralik 2026 takvimi:** 21 Aralik kis gundonumu gecesi Kar dizesi, ertesi sabah Tabela'daki "Gunaydin" dizesi yayinlaniyor; gunler uzamaya basladigi sabah bir sabah selamiyla karsilaniyor (gundonumu ani ve Istanbul gun dogumu saati timeanddate gibi bir kaynakla dogrulanacak).
-- **Mercek 6, takipciye ogut:** Kalfa, Kaldirim ve Meydan dizeleri genclere, ciraklara ve yeni is kuranlara dogrudan hitap edecek sekilde kesiliyor; ogudu dize veriyor, ekip yeni cumle eklemiyor.
-- **Mercek 7, kinetik tipografi:** OLMAZ kelimesi ekrana "getiriliyor", M-A-Z harfleri kaldirim cizgisinden asagi dusuyor, U-R yukseliyor. Donusumu dizenin kendi cumlesi tetikliyor.
-- **Mercek 10, disiplinler arasi kopru:** Kalfa'daki "Demir de oyle olur: cekic altinda." dizesi, dovmenin metalin tane yapisini inceltip dayanimini artirdigi metalurji gercegiyle eslesiyor (birincil kaynakla dogrulanacak). Cilgin fikirde klon sesin dalga formu cinar dallarina donusuyor.
-- **Mercek 11, siirden ses:** On hikayenin hepsi mevcut ElevenLabs klon sesle okunan 8-15 sn'lik birebir dize uzerine kurulu. Her birinin okuma tarifi ayri yaziliyor.
+- **Mercek 1, Instagram hikaye mekanikleri:** Dizenin kendi fiili çıkartmaya dönüşüyor. "Getirin o kelimeyi buraya" soru kutusu oluyor, Kaide'deki "Sıra sende" Instagram'ın "Sıra Sende" çıkartmasıyla buluşuyor, emoji kaydırıcı bir terazi ibresi gibi çalışıyor.
+- **Mercek 2, esnaf/kasap dili:** Önlük, bileme çeliği, terazi kefesi ve çekiç, dizenin içindeki gerçek alet olarak sahneye konuyor. Her biri metafor olmadan önce nesne olarak görünüyor.
+- **Mercek 3, Ahilik ve esnaf ahlakı:** Önlüğün kirası ile Ahi geleneğinde ustalığa geçişteki kuşak/peştamal kuşanma geleneği arasında köprü kuruluyor; ölçüde ve tartıda doğruluk Terazi dizesiyle eşleşiyor (yayından önce birincil kaynakla doğrulanacak).
+- **Mercek 4, Aralık 2026 takvimi:** 21 Aralık kış gündönümü gecesi Kar dizesi, ertesi sabah Tabela'daki "Günaydın" dizesi yayınlanıyor; günlerin uzamaya başladığı sabah bir sabah selamıyla karşılanıyor (gündönümü anı ve İstanbul gün doğumu saati timeanddate gibi bir kaynakla doğrulanacak).
+- **Mercek 6, takipçiye öğüt:** Kalfa, Kaldırım ve Meydan dizeleri gençlere, çıraklara ve yeni iş kuranlara doğrudan hitap edecek şekilde kesiliyor; öğüdü dize veriyor, ekip yeni cümle eklemiyor.
+- **Mercek 7, kinetik tipografi:** OLMAZ kelimesi ekrana "getiriliyor", M-A-Z harfleri kaldırım çizgisinden aşağı düşüyor, U-R yükseliyor. Dönüşümü dizenin kendi cümlesi tetikliyor.
+- **Mercek 10, disiplinler arası köprü:** Kalfa'daki "Demir de öyle olur: çekiç altında." dizesi, dövmenin metalin tane yapısını inceltip dayanımını artırdığı metalurji gerçeğiyle eşleşiyor (birincil kaynakla doğrulanacak). Çılgın fikirde klon sesin dalga formu çınar dallarına dönüşüyor.
+- **Mercek 11, şiirden ses:** On hikayenin hepsi mevcut ElevenLabs klon sesle okunan 8-15 sn'lik birebir dize üzerine kurulu. Her birinin okuma tarifi ayrı yazılacak.
 
-Ek olarak 8 (cinar ve sapka sembolizmi), 9 (kaydedilebilir duvar kagidi) ve 12 (eski videodan mikro-belgesel) iki fikirde destekleyici olarak kullaniliyor.
+Ek olarak 8 (çınar ve şapka sembolizmi), 9 (kaydedilebilir duvar kağıdı) ve 12 (eski videodan mikro-belgesel) iki fikirde destekleyici olarak kullanılıyor.
 
 ---
 
 ## 2. Planlanan 10 hikaye
 
-| # | Calisma adi | Siir / satir | Mekanik | Mercek |
+| # | Çalışma adı | Şiir / satır | Mekanik | Mercek |
 |---|---|---|---|---|
-| 1 | Getirin O Kelimeyi | Meydan, 37-38 | Kinetik tipografi (OLMAZ -> OLUR) + dizeden dogan soru kutusu | 7, 11, 1, 6 |
-| 2 | Onlugun Kirasi | Onluk, 369-371 | Quiz cikartmasi ("Onlugun kirasi nedir?") + sonraki karede klon sesle cevap | 1, 2, 3, 11 |
-| 3 | Cekic Altinda | Kalfa, 459-462 | 2 kare dokun-ilerle: kizgin demir ve cekic makrosu, sonra dize + metalurji notu | 10, 6, 11 |
-| 4 | Bileme Sabahi | Bileme, 1230-1233 | Bileme hareketinin boomerang dongusu, celik sesi uzerine klon ses | 2, 1, 11 |
-| 5 | Kefeyi Dogru Tut | Terazi, 689-692 | Emoji kaydirici terazi ibresi gibi: "Senin kefen ne kadar dogru?" | 1, 2, 3, 11 |
-| 6 | Kar'a Cevap | Kar, 310-311 + 317 | 21 Aralik gece; geri sayim cikartmasi ertesi sabahin gun dogumuna | 4, 11, 1 |
-| 7 | Bir Sabah Selami | Tabela, 488-491 | 22 Aralik sabah; geri sayim biter, klon sesin "GUNAYDIIIN!" cikisi | 4, 5, 11 |
-| 8 | Durarak | Kaldirim, 330 + 334-335 | 3 kare dokun-ilerle; her dokunusta kaldirim cizgisi bir adim uzar | 6, 1, 11 |
-| 9 | Sira Sende | Kaide, 1177 + 1179 | Instagram "Sira Sende" cikartmasi + kaydedilebilir duvar kagidi kare | 1, 9, 11 |
-| 10 | Sesten Cinar (CILGIN AMA YAPILABILIR) | Davul, 47-48 | Klon sesin dalga formu canli olarak cinar dallarina donusuyor, en ust dalda fotr asili; mevsimin_isi_cinar kapanis plani | 8, 10, 11, 12 |
+| 1 | Getirin O Kelimeyi | Meydan, 37-38 | Kinetik tipografi (OLMAZ -> OLUR) + dizeden doğan soru kutusu | 7, 11, 1, 6 |
+| 2 | Önlüğün Kirası | Önlük, 369-371 | Quiz çıkartması ("Önlüğün kirası nedir?") + sonraki karede klon sesle cevap | 1, 2, 3, 11 |
+| 3 | Çekiç Altında | Kalfa, 459-462 | 2 kare dokun-ilerle: kızgın demir ve çekiç makrosu, sonra dize + metalurji notu | 10, 6, 11 |
+| 4 | Bileme Sabahı | Bileme, 1230-1233 | Bileme hareketinin boomerang döngüsü, çelik sesi üzerine klon ses | 2, 1, 11 |
+| 5 | Kefeyi Doğru Tut | Terazi, 689-692 | Emoji kaydırıcı terazi ibresi gibi: "Senin kefen ne kadar doğru?" | 1, 2, 3, 11 |
+| 6 | Kar'a Cevap | Kar, 310-311 + 317 | 21 Aralık gece; geri sayım çıkartması ertesi sabahın gün doğumuna | 4, 11, 1 |
+| 7 | Bir Sabah Selamı | Tabela, 488-491 | 22 Aralık sabah; geri sayım biter, klon sesin "GÜNAYDIIIN!" çıkışı | 4, 5, 11 |
+| 8 | Durarak | Kaldırım, 330 + 334-335 | 3 kare dokun-ilerle; her dokunuşta kaldırım çizgisi bir adım uzar | 6, 1, 11 |
+| 9 | Sıra Sende | Kaide, 1177 + 1179 | Instagram "Sıra Sende" çıkartması + kaydedilebilir duvar kağıdı kare | 1, 9, 11 |
+| 10 | Sesten Çınar (ÇILGIN AMA YAPILABİLİR) | Davul, 47-48 | Klon sesin dalga formu canlı olarak çınar dallarına dönüşüyor, en üst dalda fötr asılı; mevsimin_isi_cinar kapanış planı | 8, 10, 11, 12 |
 
-Not (7): "GUNAYDIIIN!" kitapta buyuk harf ve unlemle boyle yazili; birebir korunur. Gunaydin logosu kendi turuncusuyla bu karede kullanilabilir.
-Not (9): Kaide siirindeki iki satir tirnak icinde; tirnaklar ekranda korunur.
-Not (10): mevsimin_isi_cinar_45sn.mp4'te sapka yok; dala asili fotr eklenir, ton soguk-notre cekilir.
+Not (7): "GÜNAYDIIIN!" kitapta büyük harf ve ünlemle böyle yazılı; birebir korunur. Günaydın logosu kendi turuncusuyla bu karede kullanılabilir.
+Not (9): Kaide şiirindeki iki satır tırnak içinde; tırnaklar ekranda korunur.
+Not (10): mevsimin_isi_cinar_45sn.mp4'te şapka yok; dala asılı fötr eklenir, ton soğuk-nötre çekilir.
 
 ---
 
-## 3. EN GUCLU HIKAYE — TAM KART
+## 3. EN GÜÇLÜ HİKAYE — TAM KART
 
-**Neden bu:** Usta'nin sesini tanimlayan cumle "olmaz"i oldurmak. Bu dize onu kendi agzindan, emir kipinde ve gur sekilde soyluyor. Kart 7'deki OLMAZ -> OLUR ornegini aynen tekrarlamiyor: donusumu dizenin kendi cumlesi ("Getirin o kelimeyi buraya") yonetiyor ve ayni cumle takipciye bir soru kutusu olarak geri donuyor. Acilis siirinin acilis dizeleri oldugu icin paketin 1. gunune oturuyor.
+**Neden bu:** Usta'nın sesini tanımlayan cümle "olmaz"ı oldurmak. Bu dize onu kendi ağzından, emir kipinde ve gür şekilde söylüyor. Mercek 7'deki OLMAZ -> OLUR örneğini aynen tekrarlamıyor: dönüşümü dizenin kendi cümlesi ("Getirin o kelimeyi buraya") yönetiyor ve aynı cümle takipçiye bir soru kutusu olarak geri dönüyor. Açılış şiirinin açılış dizeleri olduğu için paketin 1. gününe oturuyor.
 
-| Alan | Icerik |
+| Alan | İçerik |
 |---|---|
 | **No** | C-01 |
-| **Stil** | Beyaz zemin tipografik kinetik video; acilista tek bir AI sinematik kare. Bodoni Moda (dize), Archivo (kucuk etiket), cizgi fotr ikonu, ince kaldirim cizgisi, siyah metin, tek aksan #B3001B. |
-| **Onerilen gun ve saat** | 1. gun — 1 Aralik 2026 Sali, 08:30-09:30 (gune baslama saati). |
-| **Tur** | Video + etkilesimli (soru kutusu). |
-| **Kare sayisi ve sure** | 1 kare, 12 sn. |
+| **Stil** | Beyaz zemin tipografik kinetik video; açılışta tek bir AI sinematik kare. Bodoni Moda (dize), Archivo (küçük etiket), çizgi fötr ikonu, ince kaldırım çizgisi, siyah metin, tek aksan #B3001B. |
+| **Önerilen gün ve saat** | 1. gün — 1 Aralık 2026 Salı, 08:30-09:30 (güne başlama saati). |
+| **Tür** | Video + etkileşimli (soru kutusu). |
+| **Kare sayısı ve süre** | 1 kare, 12 sn. |
 | **Seslendirilecek metin (klon ses, birebir)** | `Kim demiş "olmaz"? Getirin o kelimeyi buraya:` `Ben "olur"un ta kendisiyim; elli yıldır ispattayım.` |
-| **Ekrandaki yazinin TAM metni** | Asama 1: `Kim demiş "olmaz"?` — Asama 2: `Getirin o kelimeyi buraya:` + tek basina buyuk `OLMAZ` — Asama 3: buyuk `OLUR` (kirmizi) — Asama 4 (son durum, 3 satir): `Ben "olur"un` / `ta kendisiyim;` / `elli yıldır ispattayım.` — alt etiket: `Meydan` — Soru kutusu: `Senin "olmaz"ın ne? Buraya getir.` **Dize imzasiz** (altinda yalnizca siir adi). **Soru kutusu metni yeni yazim, imzasiz.** Ekranda imza satiri yok. |
-| **Usta'nin hesabindan paylasim dili** | Ek aciklama metni yok; dize ve soru kutusu yeterli. |
-| **Kullanilacak materyal** | `materyal/metin/siir_kitabi.txt` satir 37-38; sablon referansi `materyal/referans/Dallar_Nereye_Uzanir_Video.html` ve `materyal/eski_videolar/yerlesim_ornegi_17sn.mp4`; AI kare icin benzerlik referansi `materyal/fotograflar/F01_atki_cay_masa.webp` (yuz, gozluk, yuzukler, atki) ve poz referansi `F04_roportaj_kare_isaret.jpg` (isaret parmagi havada; YAYINLANMAZ, yalnizca referans); ses: mevcut ElevenLabs Usta klonu (`materyal/ses/klon_*.mp3` yalnizca ses karakteri referansi). |
-| **Etkilesim cikartmasi** | Soru kutusu, son 2 sn'de ekranin alt ucte birinde: "Senin "olmaz"ın ne? Buraya getir." Takipciden kendi "olmaz"ini yazmasini istiyor. Usta'ya cevaplama gorevi yuklenmez; gelen cevaplar ekip icin arsiv ve sonraki icerik verisidir. |
-| **Muzik duygusu (soz yok)** | Melodi yok. Derin, kuru tek bir davul vurusu OLMAZ ekrana oturdugunda; ikinci, daha gur vurus OLUR yukseldiginde; ardindan 1,5 sn'lik alcak bir ugultu kuyrugu. Meydan havasi, marsvari degil; Davul siirinin ritmi. |
-| **Yapim suresi tahmini** | AI kare 1,5 saat (3-4 deneme dahil), ses 30 dk (2-3 deneme), kinetik tipografi ve ses senkronu 2,5 saat, kontrol 30 dk. Toplam ~5 saat. |
-| **Usta neden sever** | Kendi en sevdigi meydan okumayi kendi sesiyle, emir kipinde ve bir kelimeyi ekranda yere sererek soyluyor. |
-| **Dogrulama** | Kitaptan: "Meydan" (ACILIS bolumu), siir_kitabi.txt satir 37-38. Iki satir birebir, duz cift tirnak (") ve noktali virgul dahil; sapkali harf yok. Not: "elli yıldır" siirin kendi ifadesidir, ayrica bir tarih/rakam iddiasi olarak ekrana cikarilmaz; editorun onayina sunulur. |
+| **Ekrandaki yazının TAM metni** | Aşama 1: `Kim demiş "olmaz"?` — Aşama 2: `Getirin o kelimeyi buraya:` + tek başına büyük `OLMAZ` — Aşama 3: büyük `OLUR` (kırmızı) — Aşama 4 (son durum, 3 satır): `Ben "olur"un` / `ta kendisiyim;` / `elli yıldır ispattayım.` — alt etiket: `Meydan` — Soru kutusu: `Senin "olmaz"ın ne? Buraya getir.` **Dize imzasız** (altında yalnızca şiir adı). **Soru kutusu metni yeni yazım, imzasız.** Ekranda imza satırı yok. |
+| **Kullanılacak materyal** | `materyal/metin/siir_kitabi.txt` satır 37-38; şablon referansı `materyal/referans/Dallar_Nereye_Uzanir_Video.html` ve `materyal/eski_videolar/yerlesim_ornegi_17sn.mp4`; AI kare için benzerlik referansı `materyal/fotograflar/F01_atki_cay_masa.webp` (yüz, gözlük, yüzükler, atkı) ve poz referansı `F04_roportaj_kare_isaret.jpg` (işaret parmağı havada; YAYINLANMAZ, yalnızca referans); ses: mevcut ElevenLabs Usta klonu (`materyal/ses/klon_*.mp3` yalnızca ses karakteri referansı). |
+| **Etkileşim çıkartması** | Soru kutusu, son 2 sn'de ekranın alt üçte birinde: "Senin "olmaz"ın ne? Buraya getir." Takipçiden kendi "olmaz"ını yazmasını istiyor. Usta'ya cevaplama görevi yüklenmez; gelen cevaplar ekip için arşiv ve sonraki içerik verisidir. |
+| **Müzik duygusu (söz yok)** | Melodi yok. Derin, kuru tek bir davul vuruşu OLMAZ ekrana oturduğunda; ikinci, daha gür vuruş OLUR yükseldiğinde; ardından 1,5 sn'lik alçak bir uğultu kuyruğu. Meydan havası, marşvari değil; Davul şiirinin ritmi. |
+| **Yapım süresi tahmini** | AI kare 1,5 saat (3-4 deneme dahil), ses 30 dk (2-3 deneme), kinetik tipografi ve ses senkronu 2,5 saat, kontrol 30 dk. Toplam ~5 saat. |
+| **Usta neden sever** | Kendi en sevdiği meydan okumayı kendi sesiyle, emir kipinde ve bir kelimeyi ekranda yere sererek söylüyor. |
+| **Doğrulama** | Kitaptan: "Meydan" (AÇILIŞ bölümü), siir_kitabi.txt satır 37-38. İki satır birebir, düz çift tırnak (") ve noktalı virgül dahil; şapkalı harf yok. Not: "elli yıldır" şiirin kendi ifadesidir, ayrıca bir tarih/rakam iddiası olarak ekrana çıkarılmaz; editörün onayına sunulur. |
 
 ### Kare kare tarif (12 sn, 1080x1920)
 
-| Zaman | Goruntu | Ses | Sapka nerede |
+| Zaman | Görüntü | Ses | Şapka nerede |
 |---|---|---|---|
-| 0,0-2,2 | **AI sinematik kare.** Usta belden yukari, hafif alt aci; isaret parmagi havada, kameraya dogru, "getirin buraya" jesti. Arka plan: modern, beyaz mermerli, celik raflari olan aydinlik bir kasap salonu, odak disi. Soguk-notr sinematik ton. Yavas 3-4% icten yakinlasma. Alt ucte birde beyaz Bodoni yazi: `Kim demiş "olmaz"?` | 0,3 sn'de klon ses: "Kim demiş "olmaz"?" | Usta'nin basinda siyah fotr. |
-| 2,2-2,4 | Beyaza sert kesme (tek kare beyaz flas degil, temiz kesme). | — | — |
-| 2,4-4,6 | Beyaz zemin. Ust ortada cizgi fotr ikonu, ekranin 2/3 yuksekliginde ince yatay kaldirim cizgisi. Ust bolumde Archivo/Bodoni kucuk satir: `Getirin o kelimeyi buraya:` Ayni anda sag kenardan buyuk siyah Bodoni `OLMAZ` ekrana surukleniyormus gibi giriyor (hafif hareket bulaniklgi), kaldirim cizgisinin ustune "oturuyor". Oturdugu an 1. davul vurusu. | "Getirin o kelimeyi buraya:" | Cizgi fotr ikonu ust ortada. |
-| 4,6-5,4 | **Durak.** OLMAZ hareketsiz. Cizgi fotr ikonu yukaridan suzulup OLMAZ'in "O" harfinin ustune konuyor, sanki kelimenin basina sapka gecirilmis. | 0,8 sn sessizlik | Ikon "O" harfinin uzerinde. |
-| 5,4-7,6 | `M`, `A`, `Z` harfleri sirayla kaldirim cizgisinden asagi dusup ekran disina cikiyor. Ayni hizada `U` ve `R` asagidan yukselip `OL` harflerine kilitleniyor: `OLUR`, #B3001B kirmizi. Fotr ikonu "O"nun ustunde kalmaya devam ediyor. Kilitlenme aninda 2. davul vurusu. | "Ben "olur"un ta kendisiyim;" | Ikon "O" uzerinde. |
-| 7,6-10,0 | OLUR yukari kayip kuculuyor; altta dize uc satir halinde beliriyor: `Ben "olur"un` / `ta kendisiyim;` / `elli yıldır ispattayım.` Son satir siyah; "olur" kelimesi kirmizi (nakarat vurgusu). Dizenin altinda kucuk Archivo etiket: `Meydan`. | "elli yıldır ispattayım." | Ikon OLUR'un "O"sunun ustunde. |
-| 10,0-12,0 | Her sey sabit. Alt ucte birde soru kutusu alani: "Senin "olmaz"ın ne? Buraya getir." | Davul ugultusu kuyrugu, sonra sessizlik | Ikon yerinde. |
+| 0,0-2,2 | **AI sinematik kare.** Usta belden yukarı, hafif alt açı; işaret parmağı havada, kameraya doğru, "getirin buraya" jesti. Arka plan: modern, beyaz mermerli, çelik raylı aydınlık bir kasap salonu, odak dışı. Soğuk-nötr sinematik ton. Yavaş %3-4 içe yakınlaşma. Alt üçte birde beyaz Bodoni yazı: `Kim demiş "olmaz"?` | 0,3 sn'de klon ses: "Kim demiş "olmaz"?" | Usta'nın başında siyah fötr. |
+| 2,2 | Beyaza temiz kesme (flaş yok). | — | — |
+| 2,2-4,6 | Beyaz zemin. Üst ortada çizgi fötr ikonu, ekranın 2/3 yüksekliğinde ince yatay kaldırım çizgisi. Üst bölümde küçük Bodoni satır: `Getirin o kelimeyi buraya:` Aynı anda sağ kenardan büyük siyah Bodoni `OLMAZ` ekrana sürükleniyormuş gibi giriyor (hafif hareket bulanıklığı), kaldırım çizgisinin üstüne "oturuyor". Oturduğu an 1. davul vuruşu. | "Getirin o kelimeyi buraya:" | Çizgi fötr ikonu üst ortada. |
+| 4,6-5,4 | **Durak.** OLMAZ hareketsiz. Çizgi fötr ikonu yukarıdan süzülüp OLMAZ'ın "O" harfinin üstüne konuyor; kelimenin başına şapka geçirilmiş gibi. | 0,8 sn sessizlik | İkon "O" harfinin üzerinde. |
+| 5,4-7,6 | `M`, `A`, `Z` harfleri sırayla kaldırım çizgisinden aşağı düşüp ekran dışına çıkıyor. Aynı hizada `U` ve `R` aşağıdan yükselip `OL` harflerine kilitleniyor: `OLUR`, #B3001B kırmızı. Fötr ikonu "O"nun üstünde kalıyor. Kilitlenme anında 2. davul vuruşu. | "Ben "olur"un ta kendisiyim;" | İkon "O" üzerinde. |
+| 7,6-10,0 | OLUR yukarı kayıp küçülüyor; altta dize üç satır halinde beliriyor: `Ben "olur"un` / `ta kendisiyim;` / `elli yıldır ispattayım.` Metin siyah; yalnızca "olur" kelimesi kırmızı (nakarat vurgusu). Dizenin altında küçük Archivo etiket: `Meydan`. | "elli yıldır ispattayım." | İkon OLUR'un "O"sunun üstünde. |
+| 10,0-12,0 | Her şey sabit. Alt üçte birde soru kutusu alanı: "Senin "olmaz"ın ne? Buraya getir." | Davul uğultusu kuyruğu, sonra sessizlik | İkon yerinde. |
 
-Yerlesim kurallari: Her asamada ekranda en fazla 3 metin satiri. Alt 250 px ve ust 220 px Instagram arayuzu icin bos. Kart tasariminda kahve, turuncu, sepya yok.
+Yerleşim kuralları: her aşamada ekranda en fazla 3 metin satırı (OLMAZ/OLUR tek kelime satırı dahil). Alt 250 px ve üst 220 px Instagram arayüzü için boş. Kart tasarımında kahve, turuncu, sepya yok.
 
-### AI gorsel prompt'u (Ingilizce, Higgsfield/Gemini, 9:16)
+### AI görsel prompt'u (İngilizce, Higgsfield/Gemini, 9:16)
 
 ```
-Vertical 9:16 cinematic still, 1080x1920. A commanding Turkish master butcher, strong and upright, full of energy, wearing a black wide-brim fedora hat (fedora clearly visible and fully on his head), round thin-framed glasses, silver rings on his fingers, a deep crimson scarf, dark olive jacket. Waist-up, slight low angle, he raises his right index finger toward the camera in a confident "bring it here" gesture, mouth closed with a firm, determined expression, eyes direct to lens. Background: a modern, bright, minimalist butcher salon with white Carrara marble counters and brushed steel rails, softly out of focus. Cool-neutral cinematic color grade, soft daylight from the left, crisp detail, high dynamic range, no warm orange or sepia cast. Clean negative space in the lower third for text. Photorealistic, editorial portrait, 35mm lens look.
+Vertical 9:16 cinematic still, 1080x1920. A commanding Turkish master butcher, strong and upright, full of energy, wearing a black wide-brim fedora hat (fedora clearly visible and fully on his head), round thin-framed glasses, silver rings on his fingers, a deep crimson scarf, dark olive jacket. Waist-up, slight low angle, he raises his right index finger toward the camera in a confident "bring it here" gesture, mouth closed, firm and determined expression, eyes direct to lens. Background: a modern, bright, minimalist butcher salon with white Carrara marble counters and brushed steel rails, softly out of focus. Cool-neutral cinematic color grade, soft daylight from the left, crisp detail, no warm orange or sepia cast. Clean negative space in the lower third for text. Photorealistic editorial portrait, 35mm lens look.
 Negative: no cane, no walking stick, no frailty, no sad or nostalgic mood, no sepia, no orange walls, no text, no logos, no watermark, no cap or beanie, no hatless frames, no extra fingers.
 ```
-Referans: F01 (benzerlik), F04 (yalnizca poz). Ciktida sapka ve yuz F01 ile tutarli olmali; yas vurgulayan kirisik/aci isik secilmez.
+Referans: F01 (benzerlik), F04 (yalnızca poz). Çıktıda şapka ve yüz F01 ile tutarlı olmalı; yaşı vurgulayan sert yan ışık seçilmez.
 
-### ElevenLabs okuma tarifi (mevcut Usta klon sesi; bu asamada ses uretilmedi)
+### ElevenLabs okuma tarifi (mevcut Usta klon sesi; bu aşamada ses üretilmedi)
 
 - **Metin (birebir, tek blok):** `Kim demiş "olmaz"? Getirin o kelimeyi buraya: Ben "olur"un ta kendisiyim; elli yıldır ispattayım.`
-- **Toplam hedef:** 8,5-9,5 sn konusma; videoda 0,3 sn'den baslar.
-- **Tempo:** Orta-yavas, meydanda kalabaliga seslenir gibi. Acele yok; her cumle yere basar.
+- **Toplam hedef:** 8,5-9,5 sn konuşma; videoda 0,3 sn'den başlar.
+- **Tempo:** Orta-yavaş, meydanda kalabalığa seslenir gibi. Acele yok; her cümle yere basar.
 - **Vurgu:**
-  - "Kim demiş" yukselen, meydan okuyan; **"olmaz"** kelimesi tirnaklari hissettirecek sekilde hafif alayci, kisa ve sert.
-  - "Getirin" emir kipinde, en yuksek enerji; "o kelimeyi buraya" asagi inen, kesin.
-  - **"olur"un** kelimesinde en gur vurgu; "ta kendisiyim" tok ve kapali.
-  - "elli yıldır" sakin ve agir, **"ispattayım"** son hecede dusen, kapanan tonlama (soru gibi yukselmez).
-- **Duraklar:** "olmaz"? sonrasi 0,5 sn — "buraya:" sonrasi 0,8 sn (videodaki durakla ayni; OLMAZ ekranda bekler) — "kendisiyim;" sonrasi 0,4 sn — cumle sonu 1,0 sn bos.
-  - Model `<break>` etiketini destekliyorsa: `Kim demiş "olmaz"? <break time="0.5s" /> Getirin o kelimeyi buraya: <break time="0.8s" /> Ben "olur"un ta kendisiyim; <break time="0.4s" /> elli yıldır ispattayım.` (Etiketler okunacak metne dahil degildir; ekrana yazilmaz.)
-- **Baslangic ayar onerisi (denenecek):** Stability ~0,40 (gur ve canli olsun diye dusuk-orta), Similarity ~0,85, Style ~0,35, speaker boost acik. Fisiltiya, titremeye, yasli/yorgun tinıya kayan take elenir.
-- **Telaffuz notu:** "olur"un -> "olurun" diye tek kelime; "ispattayım" -> is-pat-ta-yım, cift "t" duyulmali.
+  - "Kim demiş" yükselen, meydan okuyan; **"olmaz"** kelimesi tırnakları hissettirecek şekilde kısa, sert, hafif alaycı.
+  - "Getirin" emir kipinde, en yüksek enerji; "o kelimeyi buraya" aşağı inen, kesin.
+  - **"olur"un** kelimesinde en gür vurgu; "ta kendisiyim" tok ve kapalı.
+  - "elli yıldır" sakin ve ağır; **"ispattayım"** son hecede düşen, kapanan tonlama (soru gibi yükselmez).
+- **Duraklar:** "olmaz"? sonrası 0,5 sn — "buraya:" sonrası 0,8 sn (videodaki durakla aynı; OLMAZ ekranda bekler) — "kendisiyim;" sonrası 0,4 sn — cümle sonu 1,0 sn boşluk.
+  - Model `<break>` etiketini destekliyorsa: `Kim demiş "olmaz"? <break time="0.5s" /> Getirin o kelimeyi buraya: <break time="0.8s" /> Ben "olur"un ta kendisiyim; <break time="0.4s" /> elli yıldır ispattayım.` (Etiketler okuma metnine dahil değildir; ekrana yazılmaz.)
+- **Başlangıç ayar önerisi (denenecek):** Stability ~0,40 (gür ve canlı olsun diye düşük-orta), Similarity ~0,85, Style ~0,35, speaker boost açık. Fısıltıya, titremeye, yorgun tınıya kayan take elenir.
+- **Telaffuz notu:** "olur"un -> "olurun" diye tek kelime; "ispattayım" -> is-pat-ta-yım, çift "t" duyulmalı.
 
 ---
 
-## 4. Kendi kontrolum — kirmizi cizgiler
+## 4. Kendi kontrolüm — kırmızı çizgiler
 
-**C-01 karti icin**
-- [x] Her karede fotr var: AI karede Usta'nin basinda siyah fotr; tipografik karelerde cizgi fotr ikonu surekli ekranda (OLMAZ/OLUR'un "O"su uzerinde).
-- [x] Yas vurgusu, veda tonu, nostalji yok; baston yok (negatif prompt'ta da yasakli). Ana duygu: meydan okuyan, bugun de kuran adam.
-- [x] Dize birebir (noktalama, tirnak, noktali virgul dahil), siir adi ("Meydan") ve satir no (37-38) belirtildi.
-- [x] Dize "— Cuneyt Asan" diye imzalanmadi; ekranda imza satiri yok.
-- [x] Yeni yazilan tek cumle (soru kutusu) imzasiz; "Usta dedi ki" diye sunulmuyor.
-- [x] Yas/olum/aglama veya "dunyada ilk" cagrisimi olan dize yok.
-- [x] Nusret adi, yasakli video basliklari, "Tut Elimden Ustam", kitabin kapak/onsozu, yazar adi yok.
-- [x] Sube sayisi, ortaklik/hisse, Moskova, Katar tarihi, rekor/mucit iddiasi yok. "elli yıldır" yalnizca siirin icinde; editore isaretlendi.
-- [x] Usta'ya gorev yok (kamera, kayit, cevaplama yok); yalnizca AI kare + mevcut klon ses + tipografi.
-- [x] QR kod, fiziksel dunya yonlendirmesi, "linke tikla" yok.
-- [x] Sarki sozu, telifli metin yok; muzik yalnizca duygu/tempo tarifi.
-- [x] Baska isimden alinti yok. Otizm, engelli istihdami, ozel projeler yok.
-- [x] Hazirlayanin adi yok.
-- [x] Sapkali harf yok (kitaptaki secilen dizelerde de yok).
-- [x] Tasarim: beyaz zemin, siyah metin, tek aksan #B3001B; kahve/turuncu/sepya yok; AI kare soguk-notr.
-- [x] Yasakli kelimeler ve kaliplar (yolculuk, tutku, ilham verici, unutma ki, simetrik uclemeler, unlem yagmuru) yeni metinde yok.
-- [x] Kare basina 15 sn alti (12 sn); her asamada en fazla 3 satir.
-- [x] F04 yalnizca poz referansi, yayinlanmiyor; F03, F06, F07 kullanilmiyor.
-- [x] Hicbir uretim API'si cagrilmadi (gorsel, ses, video yok); hicbir sey paylasilmadi.
+**C-01 kartı için**
+- [x] Her karede fötr var: AI karede Usta'nın başında siyah fötr; tipografik karelerde çizgi fötr ikonu sürekli ekranda (OLMAZ/OLUR'un "O"su üzerinde).
+- [x] Yaş vurgusu, veda tonu, nostalji yok; baston yok (negatif prompt'ta da yasaklı). Ana duygu: meydan okuyan, bugün de kuran adam.
+- [x] Dize birebir (noktalama, tırnak, noktalı virgül dahil), şiir adı ("Meydan") ve satır no (37-38) belirtildi.
+- [x] Dize "— Cüneyt Asan" diye imzalanmadı; ekranda imza satırı yok.
+- [x] Yeni yazılan tek cümle (soru kutusu) imzasız; "Usta dedi ki" diye sunulmuyor.
+- [x] Yas/ölüm/ağlama veya "dünyada ilk" çağrışımı olan dize yok.
+- [x] Nusret adı, yasaklı video başlıkları, "Tut Elimden Ustam", kitabın kapak/önsözü, yazar adı yok.
+- [x] Şube sayısı, ortaklık/hisse, Moskova, Katar tarihi, rekor/mucit iddiası yok. "elli yıldır" yalnızca şiirin içinde; editöre işaretlendi.
+- [x] Usta'ya görev yok (kamera, kayıt, cevaplama yok); yalnızca AI kare + mevcut klon ses + tipografi.
+- [x] QR kod, fiziksel dünya yönlendirmesi, "linke tıkla" yok.
+- [x] Şarkı sözü, telifli metin yok; müzik yalnızca duygu/tempo tarifi.
+- [x] Başka isimden alıntı yok. Otizm, engelli istihdamı, özel projeler yok.
+- [x] Hazırlayanın adı yok.
+- [x] Şapkalı harf yok (kitaptaki seçilen dizelerde de yok).
+- [x] Tasarım: beyaz zemin, siyah metin, tek aksan #B3001B; kahve/turuncu/sepya yok; AI kare soğuk-nötr.
+- [x] Yasaklı kelimeler ve kalıplar (yolculuk, tutku, ilham verici, unutma ki, simetrik üçlemeler, ünlem yağmuru) yeni metinde yok.
+- [x] Kare başına 15 sn altı (12 sn); her aşamada en fazla 3 satır.
+- [x] F04 yalnızca poz referansı, yayınlanmıyor; F03, F06, F07 kullanılmıyor.
+- [x] Hiçbir üretim API'si çağrılmadı (görsel, ses, video yok); hiçbir şey paylaşılmadı.
 
-**10 hikayelik liste icin**
-- [x] Her dize kitaptan birebir secildi ve satir numarasi `sed` ile dosyadan dogrulandi.
-- [x] Kar'dan yalnizca 310-311 ve 317 alindi; Moskova'yi anan 312-313 disarida.
-- [x] Kaldirimdaki Cocuga'dan hicbir satir alinmadi (1316 "dunyada ilk", 1310 aglama).
-- [x] Onluk (369-371) dizesindeki uclu sayim siirin kendisinden; yeni metinde uclu sayim kurulmayacak.
-- [x] Tarih ve bilim baglari (gundonumu ani, gun dogumu saati, Ahilik kusak gelenegi, dovme metalurjisi) "dogrulanacak" diye isaretli; kaynak bulunmazsa o not karttan cikarilir, dize kalir.
-- [x] mevsimin_isi_cinar ve gunaydin_etiket videolari yalnizca fotr eklenerek kullanilacak.
+**10 hikayelik liste için**
+- [x] Her dize kitaptan birebir seçildi ve satır numarası `sed` ile dosyadan doğrulandı.
+- [x] Kar'dan yalnızca 310-311 ve 317 alındı; Moskova'yı anan 312-313 dışarıda.
+- [x] Kaldırımdaki Çocuğa'dan hiçbir satır alınmadı (1316 "dünyada ilk", 1310 ağlama).
+- [x] Önlük (369-371) dizesindeki üçlü sayım şiirin kendisinden; yeni metinde üçlü sayım kurulmayacak.
+- [x] Tarih ve bilim bağları (gündönümü anı, gün doğumu saati, Ahilik kuşak geleneği, dövme metalurjisi) "doğrulanacak" diye işaretli; kaynak bulunmazsa o not karttan çıkarılır, dize kalır.
+- [x] mevsimin_isi_cinar ve gunaydin_etiket videoları yalnızca fötr eklenerek kullanılacak.
 - [x] Erzincan depremi gibi hassas anmalar listede yok.
